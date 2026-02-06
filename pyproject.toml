@@ -1,5 +1,5 @@
 [project]
-name = "ibm-watsonx-data-intelligence-mcp-server"
+name = "iflow-mcp_ibm-data-intelligence-mcp-server"
 version = "0.5.1"
 description = "MCP Server implementation for IBM Data Intelligence"
 readme = "readme_guides/README_PYPI.md"
@@ -53,7 +53,7 @@ dependencies = [
 "Documentation" = "https://github.com/ibm/data-intelligence-mcp-server"
 
 [project.scripts]
-ibm-watsonx-data-intelligence-mcp-server = "app.main:main"
+iflow-mcp_ibm-data-intelligence-mcp-server = "app.main:main"
 
 [tool.setuptools]
 package-dir = { "" = "." }
